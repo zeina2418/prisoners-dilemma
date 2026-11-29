@@ -87,7 +87,7 @@ public class Main {
         // Create the population
         List<Agent> population = new ArrayList<>();
 
-        java.util.Random random = new java.util.Random();
+        java.util.Random random = new java.util.Random(60L);
         for (int i = 0; i < populationSize; i++) {
 
             AgentType type = (i % 2 == 0)
