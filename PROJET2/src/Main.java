@@ -35,6 +35,13 @@ public class Main {
                     updateRule = new StrongestCumulativeReward();
                     break;
 
+                case "tmajority":
+                    updateRule = new MajorityType();
+                    break;
+
+                case "communication":
+                    updateRule = new CommunicationOnSuccess();
+                    break;
                 default:
                     printUsage();
                     return;
@@ -66,15 +73,13 @@ public class Main {
         // Create the population
         List<Agent> population = new ArrayList<>();
 
-        UpdateRule majorityType = new MajorityType();
-
         for (int i = 0; i < populationSize; i++) {
 
             AgentType type = (i % 2 == 0)
                     ? AgentType.TYPE_A
                     : AgentType.TYPE_B;
 
-            population.add(new Agent(majorityType, type));
+            population.add(new Agent(updateRule, type));
         }
 
         System.out.println("Starting population simulation...");
@@ -84,8 +89,7 @@ public class Main {
         System.out.println("Seed: " + seed);
 
         // Run the simulation
-        PopulationSimulation simulation =
-                new PopulationSimulation(population, maxRounds, seed);
+        PopulationSimulation simulation = new PopulationSimulation(population, maxRounds, seed, 300);
 
         simulation.run();
     }

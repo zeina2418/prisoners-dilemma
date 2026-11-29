@@ -13,29 +13,46 @@ public class PopulationSimulation {
     private final List<Agent> population;
     private final int maxRounds;
     private final Random random;
+    private final TerminalVisualizer visualizer;
 
-    public PopulationSimulation(List<Agent> population, int maxRounds, long seed) {
+    public PopulationSimulation(List<Agent> population, int maxRounds, long seed, long delayMillis) {
         this.population = new ArrayList<>(population);
         this.maxRounds = maxRounds;
         this.random = new Random(seed);
+        this.visualizer = new TerminalVisualizer(delayMillis);
     }
 
-    private void shareMemories() {
 
-        for (Agent receiver : population) {
 
-            for (Agent sender : population) {
+    private void shareSuccessfulObservations(
+            Map<Agent, Integer> previousMemorySizes) {
 
-                if (receiver != sender &&
-                        receiver.getType() == sender.getType()) {
+        for (Agent sender : population) {
 
-                    for (Observation observation : sender.getMemory()) {
+            int previousSize = previousMemorySizes.get(sender);
+
+            List<Observation> newObservations =
+                    sender.getMemory().subList(
+                            previousSize,
+                            sender.getMemory().size()
+                    );
+
+            for (Observation observation : newObservations) {
+
+                if (!observation.isSuccess()) {
+                    continue;
+                }
+
+                for (Agent receiver : population) {
                         receiver.addSharedMemory(observation);
-                    }
+                        //System.out.println(sender.getType() + " shared " + observation.getPartnerColor() + " with another agent");
+
                 }
             }
         }
     }
+
+
 
     public int run() {
 
@@ -43,7 +60,15 @@ public class PopulationSimulation {
 
         int rounds = 0;
 
+        visualizer.display(population, rounds, new ArrayList<>());
+
         while (rounds < maxRounds && !hasConverged()) {
+            // Remember memory sizes before this round's encounters
+            Map<Agent, Integer> previousMemorySizes = new HashMap<>();
+
+            for (Agent agent : population) {
+                previousMemorySizes.put(agent, agent.getMemory().size());
+            }
 
             // 1. Randomly shuffle the population
             Collections.shuffle(population, random);
@@ -51,17 +76,32 @@ public class PopulationSimulation {
             // 2. Pair agents and play one encounter
             List<Agent> pairedAgents = new ArrayList<>();
 
+            List<String> encounters = new ArrayList<>();
+
             for (int i = 0; i + 1 < population.size(); i += 2) {
 
                 Agent agent1 = population.get(i);
                 Agent agent2 = population.get(i + 1);
 
+                Color color1 = agent1.getColor();
+                Color color2 = agent2.getColor();
+
                 Simulation simulation = new Simulation(agent1, agent2);
                 simulation.playRound();
+
+                int reward = (color1 == color2) ? 1 : 0;
+
+                encounters.add(
+                        color1 + " vs " + color2 +
+                                " -> " + (reward == 1 ? "SUCCESS (+1 each)" : "NO REWARD")
+                );
 
                 pairedAgents.add(agent1);
                 pairedAgents.add(agent2);
             }
+
+            // Share successful observations between agents of the same type
+            shareSuccessfulObservations(previousMemorySizes);
 
             // 3. Calculate new colours WITHOUT applying them yet
             Map<Agent, Color> nextColors = new HashMap<>();
@@ -77,6 +117,8 @@ public class PopulationSimulation {
             }
 
             rounds++;
+
+            visualizer.display(population, rounds, encounters);
         }
 
         // 5. Display results
