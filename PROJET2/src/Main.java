@@ -42,6 +42,11 @@ public class Main {
                 case "communication":
                     updateRule = new CommunicationOnSuccess();
                     break;
+
+                case "recent":
+                    updateRule = new RecentMajority();
+                    break;
+
                 default:
                     printUsage();
                     return;
