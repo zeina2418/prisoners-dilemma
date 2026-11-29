@@ -5,72 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="22bf94ed-4b3c-47be-a440-d1bd17f57a74" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/AgentType.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/rules/CommunicationOnSuccess.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../.idea/compiler.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../.idea/encodings.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../.idea/jarRepositories.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../.idea/misc.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../.idea/prisoners-dilemma.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../README.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../logbook.pdf" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/production/prisoners-dilemma/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/production/prisoners-dilemma/.idea/compiler.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/production/prisoners-dilemma/.idea/encodings.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/production/prisoners-dilemma/.idea/jarRepositories.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/production/prisoners-dilemma/.idea/misc.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/production/prisoners-dilemma/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/production/prisoners-dilemma/.idea/prisoners-dilemma.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/production/prisoners-dilemma/.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/production/prisoners-dilemma/README.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/production/prisoners-dilemma/src/AxelrodTournament.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/production/prisoners-dilemma/src/Decision.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/production/prisoners-dilemma/src/Game.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/production/prisoners-dilemma/src/Main.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/production/prisoners-dilemma/src/Player.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/production/prisoners-dilemma/src/Score.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/production/prisoners-dilemma/src/Strategy.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/production/prisoners-dilemma/src/StrategyType.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/production/prisoners-dilemma/src/strategies/AlwaysCooperate.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/production/prisoners-dilemma/src/strategies/AlwaysDefect.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/production/prisoners-dilemma/src/strategies/Joss.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/production/prisoners-dilemma/src/strategies/Majority.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/production/prisoners-dilemma/src/strategies/Random.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/production/prisoners-dilemma/src/strategies/Tester.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/production/prisoners-dilemma/src/strategies/TitForTat.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/src/AxelrodTournament.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/src/Decision.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/src/Game.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/src/Main.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/src/Player.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/src/Score.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/src/Strategy.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/src/StrategyType.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/src/strategies/AlwaysCooperate.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/src/strategies/AlwaysDefect.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/src/strategies/Joss.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/src/strategies/Majority.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/src/strategies/Random.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/src/strategies/Tester.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../out/src/strategies/TitForTat.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../src/AxelrodTournament.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../src/Decision.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../src/Game.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../src/Main.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../src/Player.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../src/Score.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../src/Strategy.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../src/StrategyType.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../src/strategies/AlwaysCooperate.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../src/strategies/AlwaysDefect.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../src/strategies/Joss.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../src/strategies/Majority.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../src/strategies/Random.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../src/strategies/Tester.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../src/strategies/TitForTat.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Agent.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Agent.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Observation.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Observation.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/RuleType.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/RuleType.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Score.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/rules/CommunicationOnSuccess.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/rules/CommunicationOnSuccess.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -114,6 +53,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Application.Main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "main",
@@ -123,10 +63,35 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.0",
     "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
+  <component name="RunManager">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="ALTERNATIVE_JRE_PATH" value="21" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="MAIN_CLASS_NAME" value="src.Main" />
+      <module name="PROJET2" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="src.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Main" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -145,6 +110,7 @@
       <updated>1795881172088</updated>
       <workItem from="1795881174690" duration="9886000" />
       <workItem from="1795895278876" duration="5524000" />
+      <workItem from="1795955647208" duration="1647000" />
     </task>
     <servers />
   </component>

@@ -16,11 +16,11 @@ public class CommunicationOnSuccess implements UpdateRule {
     public Color chooseColor(Agent agent) {
 
         long redCount = agent.getSharedMemory().stream()
-                .filter(color -> color == Color.RED)
+                .filter(obs -> obs.getPartnerColor() == Color.RED)
                 .count();
 
         long blueCount = agent.getSharedMemory().stream()
-                .filter(color -> color == Color.BLUE)
+                .filter(obs -> obs.getPartnerColor() == Color.BLUE)
                 .count();
 
         if (redCount > blueCount) {

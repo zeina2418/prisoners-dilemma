@@ -5,5 +5,5 @@ public enum RuleType {
     MAJORITY_T, // Majority By Type
     COM_SUCCESS, // Communication On Success
     STRONGEST_CUMULATIVE_REWARD,   // Strongest Cumulative Reward
-    RANDOM
+    RANDOM // Random choice with fixed seed
 }

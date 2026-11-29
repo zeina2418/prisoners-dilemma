@@ -5,14 +5,14 @@ import java.util.List;
 
 public class Agent {
 
-    private UpdateRule updateRule;
-    private List<Observation> memory = new ArrayList<>();
+    private final UpdateRule updateRule;
+    private final List<Observation> memory = new ArrayList<>();
 
     private Color color;
     private int score;
 
-    private List<Color> sharedMemory = new ArrayList<>();
-    private AgentType agentType;
+    private final List<Observation> sharedMemory = new ArrayList<>();
+    private final AgentType agentType;
 
     public Agent(UpdateRule updateRule, AgentType agentType) {
         this.updateRule = updateRule;
@@ -40,7 +40,7 @@ public class Agent {
     }
 
     public AgentType getType() {
-        return type;
+        return agentType;
     }
 
     public void addScore(int score) {
@@ -51,11 +51,11 @@ public class Agent {
         return score;
     }
 
-    public List<Color> getSharedMemory() {
+    public List<Observation> getSharedMemory() {
         return sharedMemory;
     }
 
-    public void addSharedColor(Color color) {
-        sharedMemory.add(color);
+    public void addSharedMemory(Observation observation) {
+        sharedMemory.add(observation);
     }
 }

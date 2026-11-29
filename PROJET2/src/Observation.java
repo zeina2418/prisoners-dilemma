@@ -1,10 +1,10 @@
 package src;
 
 public class Observation {
-    private Color myColor;
-    private Color partnerColor;
-    private int reward;
-    private boolean success;
+    private final Color myColor;
+    private final Color partnerColor;
+    private final int reward;
+    private final boolean success;
 
     public Observation(Color myColor, Color partnerColor) {
         this.myColor = myColor;
