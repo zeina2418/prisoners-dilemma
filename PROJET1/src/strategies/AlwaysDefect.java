@@ -1,0 +1,18 @@
+package src.rules;
+
+import src.Decision;
+import src.Strategy;
+import src.StrategyType;
+
+import java.util.List;
+
+public class AlwaysDefect implements Strategy {
+    @Override
+    public StrategyType getStrategyType() {
+        return StrategyType.ALL_D;
+    }
+    @Override
+    public Decision decide(List<Decision> playerHistory, List<Decision> opponentHistory) {
+        return Decision.DEFECT;
+    }
+}

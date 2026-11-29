@@ -1,0 +1,34 @@
+
+package src.rules;
+
+import src.*;
+
+public class CommunicationOnSuccess implements UpdateRule {
+
+    private final UpdateRule random = new Random();
+
+    @Override
+    public RuleType getUpdateRuleType() {
+        return RuleType.COM_SUCCESS;
+    }
+
+    @Override
+    public Color chooseColor(Agent agent) {
+
+        long redCount = agent.getSharedMemory().stream()
+                .filter(color -> color == Color.RED)
+                .count();
+
+        long blueCount = agent.getSharedMemory().stream()
+                .filter(color -> color == Color.BLUE)
+                .count();
+
+        if (redCount > blueCount) {
+            return Color.RED;
+        } else if (blueCount > redCount) {
+            return Color.BLUE;
+        } else {
+            return random.chooseColor(agent);
+        }
+    }
+}
