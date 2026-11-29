@@ -15,15 +15,22 @@ public class Agent {
     private final AgentType agentType;
 
     private final boolean stubborn;
+    private final int memoryLimit;
 
-    public Agent(UpdateRule updateRule, AgentType agentType, boolean stubborn) {
+
+    public Agent(UpdateRule updateRule, AgentType agentType, boolean stubborn, int memoryLimit) {
         this.updateRule = updateRule;
         this.agentType = agentType;
         this.stubborn = stubborn;
+        this.memoryLimit = memoryLimit;
     }
 
     public void addObservation(Observation observation) {
         memory.add(observation);
+
+        if (memoryLimit != -1 && memory.size() > memoryLimit) {
+            memory.removeFirst();
+        }
     }
 
     public List<Observation> getMemory() {

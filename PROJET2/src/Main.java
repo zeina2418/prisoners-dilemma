@@ -21,6 +21,11 @@ public class Main {
             stubborn = Integer.parseInt(args[4]);
         }
 
+        int memorySize = -1;
+        if(args.length > 5) {
+            memorySize = Integer.parseInt(args[5]);
+        }
+
         int populationSize = 100;
         int maxRounds = 1000;
         long seed = 42;
@@ -96,9 +101,9 @@ public class Main {
             if(stubborn > 0) {
                 // stubborn% of the population to be stubborn
                 boolean isStubborn = random.nextDouble() < (stubborn / 100.0);
-                population.add(new Agent(updateRule, type, isStubborn));
+                population.add(new Agent(updateRule, type, isStubborn, memorySize));
             }else {
-                population.add(new Agent(updateRule, type, false));
+                population.add(new Agent(updateRule, type, false, memorySize));
             }
         }
 
@@ -108,6 +113,7 @@ public class Main {
         System.out.println("Maximum rounds: " + maxRounds);
         System.out.println("Seed: " + seed);
         System.out.println("Stubborn: " + stubborn + "%");
+        System.out.println("Memory size: " + memorySize);
 
         // Run the simulation
         PopulationSimulation simulation = new PopulationSimulation(population, maxRounds, seed, 300);
