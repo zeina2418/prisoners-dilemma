@@ -15,7 +15,11 @@ public class Main {
             return;
         }
 
+        int stubborn = 0;
         String mode = args[0].toLowerCase();
+        if(args.length > 4) {
+            stubborn = Integer.parseInt(args[4]);
+        }
 
         int populationSize = 100;
         int maxRounds = 1000;
@@ -47,6 +51,10 @@ public class Main {
                     updateRule = new RecentMajority();
                     break;
 
+                case "random":
+                    updateRule = new Random();
+                    break;
+
                 default:
                     printUsage();
                     return;
@@ -75,16 +83,23 @@ public class Main {
             return;
         }
 
+
         // Create the population
         List<Agent> population = new ArrayList<>();
 
+        java.util.Random random = new java.util.Random();
         for (int i = 0; i < populationSize; i++) {
 
             AgentType type = (i % 2 == 0)
                     ? AgentType.TYPE_A
                     : AgentType.TYPE_B;
-
-            population.add(new Agent(updateRule, type));
+            if(stubborn > 0) {
+                // stubborn% of the population to be stubborn
+                boolean isStubborn = random.nextDouble() < (stubborn / 100.0);
+                population.add(new Agent(updateRule, type, isStubborn));
+            }else {
+                population.add(new Agent(updateRule, type, false));
+            }
         }
 
         System.out.println("Starting population simulation...");
@@ -92,6 +107,7 @@ public class Main {
         System.out.println("Population size: " + populationSize);
         System.out.println("Maximum rounds: " + maxRounds);
         System.out.println("Seed: " + seed);
+        System.out.println("Stubborn: " + stubborn + "%");
 
         // Run the simulation
         PopulationSimulation simulation = new PopulationSimulation(population, maxRounds, seed, 300);
@@ -102,7 +118,9 @@ public class Main {
     private static void printUsage() {
 
         System.out.println("Usage:");
-        System.out.println("  majority [populationSize] [maxRounds] [seed]");
+        System.out.println("  majority [populationSize] [maxRounds] [seed] [stubborn] [taille memoire]");
+        System.out.println("  strongest [populationSize] [maxRounds] [seed] [stubborn] [taille memoire]");
+        System.out.println("  strongest [populationSize] [maxRounds] [seed] [stubborn]");
         System.out.println("  strongest [populationSize] [maxRounds] [seed]");
     }
 }

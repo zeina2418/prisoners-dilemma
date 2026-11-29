@@ -14,9 +14,12 @@ public class Agent {
     private final List<Observation> sharedMemory = new ArrayList<>();
     private final AgentType agentType;
 
-    public Agent(UpdateRule updateRule, AgentType agentType) {
+    private final boolean stubborn;
+
+    public Agent(UpdateRule updateRule, AgentType agentType, boolean stubborn) {
         this.updateRule = updateRule;
         this.agentType = agentType;
+        this.stubborn = stubborn;
     }
 
     public void addObservation(Observation observation) {
@@ -47,8 +50,8 @@ public class Agent {
         this.score += score;
     }
 
-    public int getScore() {
-        return score;
+    public boolean isStubborn() {
+        return stubborn;
     }
 
     public List<Observation> getSharedMemory() {

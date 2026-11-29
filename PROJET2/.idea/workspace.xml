@@ -5,9 +5,27 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="22bf94ed-4b3c-47be-a440-d1bd17f57a74" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/src/Agent.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/src/Agent.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/src/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/src/Main.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/src/PopulationSimulation.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/src/PopulationSimulation.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/src/TerminalVisualizer.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/src/TerminalVisualizer.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/src/rules/CommunicationOnSuccess.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/src/rules/CommunicationOnSuccess.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/src/rules/MajoritySimple.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/src/rules/MajoritySimple.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/src/rules/MajorityType.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/src/rules/MajorityType.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/src/rules/Random.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/src/rules/Random.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/src/rules/RecentMajority.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/src/rules/RecentMajority.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/src/rules/StrongestCumulativeReward.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/src/rules/StrongestCumulativeReward.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Agent.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Agent.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/PopulationSimulation.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/PopulationSimulation.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/RuleType.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/RuleType.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/TerminalVisualizer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/TerminalVisualizer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/rules/CommunicationOnSuccess.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/rules/CommunicationOnSuccess.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/rules/MajoritySimple.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/rules/MajoritySimple.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/rules/MajorityType.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/rules/MajorityType.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/rules/Random.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/rules/Random.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/rules/RecentMajority.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/rules/RecentMajority.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/rules/StrongestCumulativeReward.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/rules/StrongestCumulativeReward.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -51,7 +69,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "Application.Main.executor": "Run",
+    "Application.Main.executor": "Debug",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "main",
@@ -108,11 +126,22 @@
       <updated>1795881172088</updated>
       <workItem from="1795881174690" duration="9886000" />
       <workItem from="1795895278876" duration="5524000" />
-      <workItem from="1795955647208" duration="2801000" />
+      <workItem from="1795955647208" duration="21120000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/Main.java</url>
+          <line>8</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>

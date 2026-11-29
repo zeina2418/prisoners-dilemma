@@ -14,6 +14,9 @@ public class MajorityType implements UpdateRule {
 
     @Override
     public Color chooseColor(Agent agent) {
+        if(agent.isStubborn() && !agent.getMemory().isEmpty()) {
+            return agent.getMemory().getLast().getMyColor();
+        }
 
         long redCount = agent.getMemory().stream()
                 .filter(obs -> obs.getPartnerColor() == Color.RED)

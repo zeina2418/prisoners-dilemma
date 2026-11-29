@@ -15,6 +15,10 @@ public class CommunicationOnSuccess implements UpdateRule {
     @Override
     public Color chooseColor(Agent agent) {
 
+        if(agent.isStubborn() && !agent.getMemory().isEmpty()) {
+            return agent.getMemory().getLast().getMyColor();
+        }
+
         long redCount = agent.getSharedMemory().stream()
                 .filter(obs -> obs.getPartnerColor() == Color.RED)
                 .count();

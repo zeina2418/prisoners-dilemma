@@ -127,7 +127,7 @@ public class PopulationSimulation {
         System.out.println("Converged: " + hasConverged());
 
         if (hasConverged()) {
-            System.out.println("Winning colour: " + population.get(0).getColor());
+            System.out.println("Winning colour: " + population.getFirst().getColor());
         }
 
         return rounds;
@@ -147,7 +147,7 @@ public class PopulationSimulation {
             return false;
         }
 
-        Color firstColor = population.get(0).getColor();
+        Color firstColor = population.getFirst().getColor();
 
         for (Agent agent : population) {
             if (agent.getColor() != firstColor) {

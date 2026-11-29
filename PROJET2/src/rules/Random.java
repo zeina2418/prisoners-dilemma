@@ -18,7 +18,9 @@ public class Random implements UpdateRule {
 
     @Override
     public Color chooseColor(Agent agent) {
-
+        if(agent.isStubborn() && !agent.getMemory().isEmpty()) {
+            return agent.getMemory().getLast().getMyColor();
+        }
         int randomNum = random.nextInt(2);
         return Color.values()[randomNum];
     }

@@ -16,6 +16,9 @@ public class RecentMajority implements UpdateRule {
     @Override
     public Color chooseColor(Agent agent) {
 
+        if(agent.isStubborn() && !agent.getMemory().isEmpty()) {
+            return agent.getMemory().getLast().getMyColor();
+        }
         List<Observation> memory = agent.getMemory();
 
         if (memory.size() < 3) {

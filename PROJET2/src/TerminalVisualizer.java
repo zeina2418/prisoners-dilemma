@@ -9,7 +9,6 @@ public class TerminalVisualizer {
 
     private static final String RED = "\u001B[41m  \u001B[0m";
     private static final String BLUE = "\u001B[44m  \u001B[0m";
-    private static final String RESET = "\u001B[0m";
 
     public TerminalVisualizer(long delayMillis) {
         this.delayMillis = delayMillis;
@@ -58,11 +57,11 @@ public class TerminalVisualizer {
         System.out.println("BLUE : " + blueCount +
                 " (" + percentage(blueCount, population.size()) + "%)");
 
-        System.out.println("\n---------- RECENT ENCOUNTERS ----------");
+        /*System.out.println("\n---------- RECENT ENCOUNTERS ----------");
 
         for (String encounter : encounters) {
             System.out.println(encounter);
-        }
+        }*/
 
         try {
             Thread.sleep(delayMillis);

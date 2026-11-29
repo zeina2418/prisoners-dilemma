@@ -13,6 +13,9 @@ public class StrongestCumulativeReward implements UpdateRule {
     @Override
     public Color chooseColor(Agent agent) {
 
+        if(agent.isStubborn() && !agent.getMemory().isEmpty()) {
+            return agent.getMemory().getLast().getMyColor();
+        }
         long redReward = agent.getMemory().stream()
                 .filter(obs -> obs.getMyColor() == Color.RED)
                 .mapToInt(Observation::getReward)
